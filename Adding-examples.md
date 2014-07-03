@@ -1,17 +1,33 @@
-Examples help demonstrate different programming concepts and functionality of the library. They can be found on the [p5.js learning page](http://p5js.org/site/learning/#examples), and run on the page, allowing people to edit and play with them. We are in the process of porting [examples](http://processing.org/examples/) from the Processing site, as well as creating new ones, and would love your help.
+Examples help demonstrate different programming concepts and functionality of the library. They can be found on the [p5.js learning page](http://p5js.org/site/learning/#examples), and run on the page, allowing people to edit and play with them. We are in the process of porting [examples](http://processing.org/examples/) from the Processing site, as well as creating new ones, and would love your help. 
 
-It is best to build and test the example code using your own HTML file, linking to the most recent version of p5.js.
+Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after step 2, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
 
-Then place your example as a single JS file (do not include the HTML) in the [learning/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). If there are any assets (images, json, etc) place them in the [learning/examples_assets folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_assets). Please keep these assets files as small as possible.
+1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
+* Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code.
+
+2. At the top of the JS file you create, add a heading using the template below:
+```javascript
+/*
+ * @name Your Example Name Here
+ * @description Write a description of your example here. This gets displayed
+ * on the page underneath your example. You can use <br><br> to add a line break.
+ * Please limit lines to 80 columns (total characters) long.
+ */
+```
+
+3. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [`learning/examples_src folder`](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
+* Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
+* Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. 
+
+4. Make sure you have [nodejs](nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the `learning/build_examples/` folder. To build everything, just type:
+```
+node .
+```
+
+5. View `learning/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
+
+6. Submit a PR!
+
+**Question?** Email [hello@p5js.org](mailto:hello@p5js.org) for help!
 
 
-First, email [hello@p5js.org](mailto:hello@p5js.org) to let us know which examples you would like to contribute.
-
-
-###Generating documentation
-
-Run `grunt requirejs:yuidoc_theme` once first to generate all local files needed. Run it again anytime you make changes to the core JS files behind the yuidoc reference page. These are changes in files located in the yuidoc-p5-theme-src folder, NOT inline documentation changes to src. This regenerates the templates, then run `grunt yui` to regenerate the referenced based on the updated theme.
-
-Run `grunt yui` to regenerate documentation without recompiling the code. You can view it locally in docs/reference (note that you need to be running a server for it to display correctly). If you notice the page not updating, try deleting the `reference/` folder and running the command again.
-
-Periodically, the reference folder is manually copied over to p5js.org.
