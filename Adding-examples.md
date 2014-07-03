@@ -1,6 +1,8 @@
 Examples help demonstrate different programming concepts and functionality of the library. They can be found on the [p5.js learning page](http://p5js.org/site/learning/#examples), and run on the page, allowing people to edit and play with them. We are in the process of porting [examples](http://processing.org/examples/) from the Processing site, as well as creating new ones, and would love your help. 
 
-Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after step 2, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
+Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after the first section, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
+
+## Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
 * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code.
@@ -14,6 +16,8 @@ Below are the steps below to add your own. If you do not want to attempt command
  * Please limit lines to 80 columns (total characters) long.
  */
 ```
+
+## Build your example into p5js.org
 
 3. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [`learning/examples_src folder`](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
 * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
