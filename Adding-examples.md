@@ -26,15 +26,13 @@ Below are the steps below to add your own. If you do not want to attempt command
   * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. 
 
 2. Make sure you have [nodejs](nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the `learning/build_examples/` folder. To build everything, just type:
-```
-node .
-```
+  ```
+  node .
+  ```
 
+3. View `learning/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
 
-5. View `learning/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
-
-
-6. Submit a PR!
+4. Submit a PR!
 
 **Question?** Email [hello@p5js.org](mailto:hello@p5js.org) for help!
 
