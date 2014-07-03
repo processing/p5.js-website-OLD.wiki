@@ -32,8 +32,9 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 3. View `learning/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
 
-4. Submit a PR!
+4. Submit a pull request!
 
-**Question?** Email [hello@p5js.org](mailto:hello@p5js.org) for help!
+### Questions?
+Email [hello@p5js.org](mailto:hello@p5js.org) for help!
 
 
