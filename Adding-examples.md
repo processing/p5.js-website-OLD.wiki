@@ -7,7 +7,6 @@ Below are the steps below to add your own. If you do not want to attempt command
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
 * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code.
 
-
 2. At the top of the JS file you create, add a heading using the template below:
 ```javascript
 /*
@@ -25,6 +24,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [`learning/examples_src folder`](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
 * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
 * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. 
+
 
 
 2. Make sure you have [nodejs](nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the `learning/build_examples/` folder. To build everything, just type:
