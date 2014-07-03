@@ -12,8 +12,8 @@ Below are the steps below to add your own. If you do not want to attempt command
 /*
  * @name Your Example Name Here
  * @description Write a description of your example here. This gets displayed
- * on the page underneath your example. You can use <br><br> to add a line break.
- * Please limit lines to 80 columns (total characters) long.
+ * on the page underneath your example. You can use <br><br> to add a line
+ * break. Please limit lines to 80 columns (total characters) long.
  */
 ```
 
