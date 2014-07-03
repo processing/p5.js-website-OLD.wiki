@@ -2,7 +2,7 @@ Examples help demonstrate different programming concepts and functionality of th
 
 Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after the first section, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
 
-## Create your example
+### Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
 * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code.
@@ -17,7 +17,7 @@ Below are the steps below to add your own. If you do not want to attempt command
  */
 ```
 
-## Add your example to p5js.org
+### Add your example to p5js.org
 
 *Again, you are welcome to just email your examples to [hello@p5js.org](mailto:hello@p5js.org), otherwise follow the directions below to add it yourself.*
 
