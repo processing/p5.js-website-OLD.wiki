@@ -2,6 +2,11 @@ Examples help demonstrate different programming concepts and functionality of th
 
 Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after the first section, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
 
+### Make an issue
+
+1. Create a new issue on the [p5js.org github repository](https://github.com/lmccart/p5js.org) listing the examples you are creating, so efforts aren't duplicated.
+
+
 ### Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
