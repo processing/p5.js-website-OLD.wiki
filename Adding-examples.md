@@ -26,13 +26,13 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 *Again, you are welcome to just email your examples to [hello@p5js.org](mailto:hello@p5js.org), otherwise follow the directions below to add it yourself.*
 
-1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [`learning/examples_src` folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
+1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [learning/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
   * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
   * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. The name of the link on the learning page is taken from the @name field in the JS file.
 
-2. If you have any extra files that need to be included (images, JSON, etc), place them in the [`learning/examples/assets/' folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples/assets). Try to keep these files small.
+2. If you have any extra files that need to be included (images, JSON, etc), place them in the [learning/examples/assets/ folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples/assets). Try to keep these files small.
 
-3. Make sure you have [nodejs](nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the `learning/build_examples/` folder. To build everything, just type:
+3. Make sure you have [nodejs](nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the learning/build_examples/ folder. To build everything, just type:
   ```
   node .
   ```
