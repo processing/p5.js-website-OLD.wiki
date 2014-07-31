@@ -12,7 +12,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
 * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code.
 
-2. At the top of the JS file you create, add a heading using the template below:
+2. At the top of the JS file you create, add a heading using the template below. *The frame displaying your running example will default to the size you set with createCanvas() but if you'd like to specify an alternate size (maybe because you have elements outside the canvas, for example), add the @frame line.
 ```javascript
 /*
  * @name Your Example Name Here (This shows up on the learning page as well.)
