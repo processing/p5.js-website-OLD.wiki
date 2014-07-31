@@ -16,6 +16,7 @@ Below are the steps below to add your own. If you do not want to attempt command
 ```javascript
 /*
  * @name Your Example Name Here (This shows up on the learning page as well.)
+ * @frame 720,400 (optional)
  * @description Write a description of your example here. This gets displayed
  * on the page underneath your example. You can use <br><br> to add a line
  * break. Please limit lines to 80 columns (total characters) long.
