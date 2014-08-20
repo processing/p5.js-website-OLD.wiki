@@ -27,22 +27,22 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 *Again, you are welcome to just email your examples to [hello@p5js.org](mailto:hello@p5js.org), otherwise follow the directions below to add it yourself.*
 
-1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [learning/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
+1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [learn/examples_src folder](https://github.com/lmccart/p5js.org/tree/master/learn/examples_src) of the [p5js.org repository](https://github.com/lmccart/p5js.org). 
   * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
   * Your file can be named anything, but include an XX_ prefix before the name. This number (starting with 00) indicates the order that the files will show up on the page. The name of the link on the learning page is taken from the @name field in the JS file.
 
-2. If you have any extra files that need to be included (images, JSON, etc), place them in the [learning/examples/assets/ folder](https://github.com/lmccart/p5js.org/tree/master/site/learning/examples/assets). Try to keep these files small.
+2. If you have any extra files that need to be included (images, JSON, etc), place them in the [learn/examples/assets/](https://github.com/lmccart/p5js.org/tree/master/learn/examples/assets) folder. Try to keep these files small.
 
 3. Make sure you have [nodejs](http://nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, first run the Node Package Manager to automatically install the packages we have listed as dependencies:
   ```
   npm install
   ```
-Then, navigate to the learning/build_examples/ folder. To build everything, just type:
+Then, navigate to the [learn/build_examples/](https://github.com/lmccart/p5js.org/tree/master/learn/build_examples/) folder. To build everything, just type:
   ```
   node .
   ```
 
-4. View `learning/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
+4. View `learn/index.php` in your browser to confirm that your example got linked in, and follow the link to your example to see it running. Note that you will need to use a server to see the php page rendered. See the apache section in this [tutorial](https://github.com/lmccart/p5.js/wiki/Local-server) for more info.
 
 5. Submit a pull request!
 
