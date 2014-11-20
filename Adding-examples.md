@@ -33,11 +33,11 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 2. If you have any extra files that need to be included (images, JSON, etc), place them in the [learn/examples/assets/](https://github.com/lmccart/p5js.org/tree/master/learn/examples/assets) folder. Try to keep these files small.
 
-3. Make sure you have [nodejs](http://nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, first run the Node Package Manager to automatically install the packages we have listed as dependencies:
+3. Make sure you have [nodejs](http://nodejs.org) installed. (Node is the tool we use to automatically build the learning page and individual pages for each example.) Using the command line, navigate to the [learn/build_examples/](https://github.com/lmccart/p5js.org/tree/master/learn/build_examples/) folder. First run the Node Package Manager to automatically install the packages we have listed as dependencies:
   ```
   npm install
   ```
-Then, navigate to the [learn/build_examples/](https://github.com/lmccart/p5js.org/tree/master/learn/build_examples/) folder. To build everything, just type:
+Then,  To build everything, just type:
   ```
   node .
   ```
