@@ -2,17 +2,17 @@ Examples help demonstrate different programming concepts and functionality of th
 
 Below are the steps below to add your own. If you do not want to attempt command line building of your examples, you can stop after the first two sections, and send an email to [hello@p5js.org](mailto:hello@p5js.org) with your examples attached, clearly indicating their title/topic. Otherwise, follow through to the end and submit a pull request!
 
-### For beginners
+## For beginners
 
 * If you are not yet familiar with GitHub we recommend checking out [this tutorial](https://guides.github.com/activities/hello-world/).
 * If you are new to contributing to p5.js, you may want to watch the [Inside p5.js](http://www.luisapereira.net/teaching/looking-inside-p5/) videos. While these videos are talking about the codebase for p5.js and not the p5js.org website, the beginning part explaining the tools used is relevant.
 
-### Make an issue
+## Make an issue
 
 1. Create a new issue on the [p5js.org github repository](https://github.com/lmccart/p5js.org) listing the examples you are creating with your name, so efforts aren't duplicated.
 
 
-### Create your example
+## Create your example
 
 1. First, build and test the example code using your own HTML file, linking to the most recent version of p5.js. You can find examples to port [here](http://processing.org/examples/).
 * Please use two spaces tabs and see this [style guide](https://github.com/rwaldron/idiomatic.js/) for more specifics about styling your code. Examples should typically be 710px wide, and a recommended height is 400px. Feel free to modify these dimensions, especially the height as appropriate.
@@ -29,7 +29,7 @@ Below are the steps below to add your own. If you do not want to attempt command
  */
 ```
 
-### Add your example to p5js.org
+## Add your example to p5js.org
 
 1. When your example is created, place your single JS file with your code and heading (do not include the HTML or p5.js) in the [src/data/examples/en/](https://github.com/processing/p5.js-website/tree/master/src/data/examples/en/) folder of the [p5js.org repository](https://github.com/processing/p5.js-website). 
   * Note that the subfolder determines the topic heading it displays under on the index. Add your file into the appropriate folder, or create a new one if necessary. The XX_ prefix determines the order the topics display in on the index page.
@@ -51,9 +51,9 @@ Below are the steps below to add your own. If you do not want to attempt command
 
 5. A local build of the p5js.org site should open in your web browser and you can navigate to the examples page to see your changes.
 
-5. Submit a pull request!
+6. Submit a pull request!
 
-### Questions?
+## Questions?
 Email [hello@p5js.org](mailto:hello@p5js.org) for help!
 
 
